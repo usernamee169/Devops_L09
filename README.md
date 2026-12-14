@@ -32,7 +32,6 @@
 # Модифицируем приложение Flask  
 Добавляем вывод имени реплики приложения на веб-страницу  
 
-
 # Готовим образы контейнеров и делаем их доступными в кластере k8s  
 Производим сборку образа из исходников прямо внутри minikube  
 <img width="732" height="212" alt="Снимок000" src="https://github.com/user-attachments/assets/543c2dc5-b256-4373-9327-36f331974a24" />  
@@ -46,5 +45,7 @@
 применяем манифесты 
 проверяем статус развертывания реплик
 проверяем сервисы
+<img width="633" height="200" alt="Снимок4" src="https://github.com/user-attachments/assets/3446c7c0-c292-4667-851d-567727c2cbaf" />
 
+<img width="846" height="118" alt="Снимок5" src="https://github.com/user-attachments/assets/2c343582-bb73-4eb6-a420-82f02a842b7e" />
 
